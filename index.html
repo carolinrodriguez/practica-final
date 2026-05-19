@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Belleza Glow</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">✨ Belleza Glow ✨</div>
+
+        <nav>
+            <ul>
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#nosotros">Nosotros</a></li>
+                <li><a href="#consejos">Consejos</a></li>
+                <li><a href="#galeria">Galería</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <section id="inicio" class="hero">
+            <h1>Bienvenidos a Belleza Glow</h1>
+            <p>Tu espacio favorito de maquillaje, skincare y cuidado personal.</p>
+            <button onclick="mostrarMensaje()">Descubrir más</button>
+        </section>
+
+        <section id="nosotros" class="contenedor">
+            <h2>Nosotros</h2>
+            <p>
+                Esta página fue creada para compartir consejos de belleza,
+                tendencias modernas y tips para el cuidado personal.
+                Nuestro objetivo es inspirar confianza y creatividad.
+            </p>
+        </section>
+
+        <section id="consejos" class="contenedor tarjetas">
+            <h2>Consejos de Belleza</h2>
+
+            <div class="card">
+                <h3>Skincare</h3>
+                <p>Limpiar e hidratar la piel ayuda a mantenerla sana y brillante.</p>
+            </div>
+
+            <div class="card">
+                <h3>Maquillaje</h3>
+                <p>Usa tonos suaves y naturales para un look elegante.</p>
+            </div>
+
+            <div class="card">
+                <h3>Cuidado del cabello</h3>
+                <p>Aplicar mascarillas ayuda a mantener el cabello fuerte y brillante.</p>
+            </div>
+        </section>
+
+        <section id="galeria" class="contenedor">
+            <h2>Galería</h2>
+
+            <div class="grid-galeria">
+                <img src="https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?q=80&w=800" alt="Belleza 1">
+
+                <img src="https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?q=80&w=800" alt="Belleza 2">
+
+                <img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?q=80&w=800" alt="Belleza 3">
+
+                <img src="https://images.unsplash.com/photo-1496747611176-843222e1e57c?q=80&w=800" alt="Belleza 4">
+
+                <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?q=80&w=800" alt="Belleza 5">
+
+                <img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?q=80&w=800" alt="Belleza 6">
+
+                <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?q=80&w=800" alt="Belleza 7">
+
+                <img src="https://images.unsplash.com/photo-1521572267360-ee0c2909d518?q=80&w=800" alt="Belleza 8">
+
+                <img src="https://images.unsplash.com/photo-1512436991641-6745cdb1723f?q=80&w=800" alt="Belleza 9">
+
+                <img src="https://images.unsplash.com/photo-1515377905703-c4788e51af15?q=80&w=800" alt="Belleza 10">
+            </div>
+        </section>
+
+        <section class="contenedor multimedia">
+            <h2>Video de Belleza</h2>
+
+            <video controls width="100%">
+                <source src="ssstik.io_@nadina_ioana_1779119285290.mp4" type="video/mp4">
+            </video>
+
+            <h2>Audio Relajante</h2>
+
+            <audio controls>
+                <source src="ssstik.io_1779119291595 (1).mp3" type="audio/mpeg">
+            </audio>
+        </section>
+
+        <section id="contacto" class="contenedor">
+            <h2>Contacto</h2>
+
+            <form id="formulario">
+
+                <input type="text" id="nombre" placeholder="Tu nombre" required>
+
+                <input type="email" id="correo" placeholder="Tu correo" required>
+
+                <textarea id="mensaje" placeholder="Escribe tu mensaje" required></textarea>
+
+                <button type="submit">Enviar</button>
+
+            </form>
+        </section>
+
+    </main>
+
+    <button id="arriba">⬆</button>
+
+    <footer>
+        <p>© 2026 Belleza Glow | Página creada por Carolin</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
